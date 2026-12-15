@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Uploaded medical files and private data
+storage/*
+!storage/.gitkeep
+uploads/
+*.pdf
+*.dcm
+
+# AI model weights and generated files
+ai_models/weights/
+ai_models/checkpoints/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Private datasets
+datasets/private/
+datasets/raw/
+
+# Logs
+*.log
+logs/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
